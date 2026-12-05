@@ -1,0 +1,6 @@
+---
+# vars file for wsl-keeagent
+
+wsl_keeagent_packages:
+  - unzip
+  - socat
